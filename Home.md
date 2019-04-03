@@ -1,7 +1,7 @@
 ## Setting up the Build Environment
 
 ### On Lubuntu:
-```bash
+```sh
 sudo apt-get update
 sudo apt-get install genromfs gcc-arm-none-eabi
 wget https://download.qemu.org/qemu-2.12.1.tar.xz
