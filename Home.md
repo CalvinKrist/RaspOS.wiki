@@ -1,9 +1,14 @@
-## Installing the ARM Development Tools
+## Setting up the Build Environment
 
-### On Ubuntu:
-1. `sudo apt-get update`
-2. `apt-get install genromfs gcc-arm-none-eabi`
-3. `sudo apt-get install nodejs`
-4. `sudo apt-get install npm`
-5. `sudo npm install --global xpm`
-6. `sudo xpm install --global @gnu-mcu-eclipse/arm-none-eabi-gcc`
+### On Lubuntu:
+```bash
+sudo apt-get update
+sudo apt-get install genromfs gcc-arm-none-eabi
+wget https://download.qemu.org/qemu-2.12.1.tar.xz
+tar xvJf qemu-2.12.1.tar.xz
+cd qemu-2.12.1
+sudo ./configure
+sudo make
+```
+
+You might have trouble running `sudo ./confugre` or `make` because some libraries aren't installed. In my experience, the apt-get commands had a lot of trouble installing all the dependencies, and they had to be installed manually. I.e., I had to apt-get each dependency manually, it failed to do it automatically.
