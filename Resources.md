@@ -5,3 +5,4 @@
     * Info on `Generic ARM Timer` found on page 13
 * [Excelent list of memory mapped registers](https://github.com/raspberrypi/linux/blob/rpi-3.6.y/arch/arm/mach-bcm2708/include/mach/platform.h)
     * This is the header from a Linux distro. Consider implementing the same at some point
+* [Full ARM Documentation.](https://static.docs.arm.com/ddi0487/ca/DDI0487C_a_armv8_arm.pdf?_ga=2.157161080.2134896525.1554409804-1120894666.1554134283)
